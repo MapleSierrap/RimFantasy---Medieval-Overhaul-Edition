@@ -60,7 +60,7 @@
         <spawnGlowerInFacedCell>true</spawnGlowerInFacedCell>
         <colorOptions>
           <li>
-            <glowRadius>4</glowRadius>
+            <glowRadius>7</glowRadius>
             <glowColor>(255,255,149,0)</glowColor> <!--20% reduction of original-->
           </li>
         </colorOptions>

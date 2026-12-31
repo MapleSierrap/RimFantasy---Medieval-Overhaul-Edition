@@ -56,7 +56,7 @@
     <clearBuildingArea>false</clearBuildingArea>
     <comps>
       <li Class="CompProperties_Glower">
-        <glowRadius>6</glowRadius>
+        <glowRadius>9</glowRadius>
         <glowColor>(255,255,149,0)</glowColor> <!--20% reduction of original-->
       </li>
       <li Class="CompProperties_HeatPusher">
